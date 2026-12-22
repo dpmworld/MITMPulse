@@ -164,8 +164,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Citrix NetScaler Gateway Service Endpoint (DaaS)",
                 new[] { "DigiCert", "Sectigo", "GoDaddy" },
-                new DateTime(2026, 10, 16, 1, 59, 59, DateTimeKind.Utc),
-                "FD93956E6143F0942FC4FD6760E65BE4FC4C8F19"),
+                new DateTime(2027, 3, 26, 23, 59, 59, DateTimeKind.Utc),
+                "D9FB9DD65AC73D24871630CF2B8A4E001CFE5AA3"),
 
             new EndpointPreset(
                 "Citrix Workspace Agent Hub (EU)",
@@ -173,8 +173,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Citrix Workspace Agent Control Plane (Europe)",
                 new[] { "DigiCert", "Sectigo" },
-                new DateTime(2027, 1, 11, 0, 59, 59, DateTimeKind.Utc),
-                "2EC3B62283D0BD480A2D5777E33CED1D88215778"),
+                new DateTime(2027, 5, 29, 23, 59, 59, DateTimeKind.Utc),
+                "1030A21607F1A0EEA78AEDDE7E8EC1EE3B741CA5"),
 
             new EndpointPreset(
                 "Citrix Workspace Agent Hub (US)",
@@ -182,8 +182,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Citrix Workspace Agent Control Plane (United States)",
                 new[] { "DigiCert", "Sectigo" },
-                new DateTime(2027, 1, 11, 0, 59, 59, DateTimeKind.Utc),
-                "0569B9577FE6C1C952B3B1DB48C0D9A75EB4384F"),
+                new DateTime(2027, 5, 29, 23, 59, 59, DateTimeKind.Utc),
+                "A69FFA8E451A4AA6004AEABF9BC39422F86AE648"),
 
             new EndpointPreset(
                 "Citrix Workspace Agent Hub (AP-S)",
@@ -191,8 +191,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Citrix Workspace Agent Control Plane (Asia-Pacific)",
                 new[] { "DigiCert", "Sectigo" },
-                new DateTime(2027, 1, 11, 0, 59, 59, DateTimeKind.Utc),
-                "86892F1A8CEB820BF5D407C7C5BB91EAF30AAC1C"),
+                new DateTime(2027, 5, 29, 23, 59, 59, DateTimeKind.Utc),
+                "2870CFB4C6EBFDD0A358015F424317A68616DEA1"),
 
             new EndpointPreset(
                 "Microsoft Entra ID / Azure AD",
@@ -200,8 +200,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Microsoft Authentication Service (High SSO SSL Inspection Risk)",
                 new[] { "DigiCert", "Microsoft", "Sectigo", "GlobalSign" },
-                new DateTime(2026, 12, 12, 0, 59, 59, DateTimeKind.Utc),
-                "EB7711B2EA1A8D920C5060328A08A24A93C288DE;D36EDAAC39C9581AE2F36F16D9E2C03DB5C7DADB"),
+                new DateTime(2027, 3, 15, 23, 59, 59, DateTimeKind.Utc),
+                "7533FD14D50ABF3BEC9672E70F48DD2A8D280E2A"),
 
             new EndpointPreset(
                 "Azure Virtual Desktop Gateway",
@@ -209,8 +209,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Microsoft Remote Desktop / AVD Gateway Service",
                 new[] { "Microsoft", "DigiCert", "Sectigo" },
-                new DateTime(2027, 1, 19, 17, 31, 41, DateTimeKind.Utc),
-                "2F5DA3E7FA20B155C0B5E234A3152A6E4D99B6B3;B80140DC2DD174B577C81D9E30B718090CD166FC;0DDB05F2F8EC6D2B8DB60C6B8A5AE196D1C40B40"),
+                new DateTime(2027, 3, 8, 12, 36, 36, DateTimeKind.Utc),
+                "D3228B03399C8C48DC0EE25045A9E9EA9868E96E;FBB003D0152D0AEC3846F76915BF162E6494457B"),
 
             new EndpointPreset(
                 "Microsoft Teams",
@@ -218,8 +218,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Microsoft Teams Web & Native Client Endpoint",
                 new[] { "Microsoft", "DigiCert", "Sectigo", "GlobalSign" },
-                new DateTime(2026, 12, 3, 20, 36, 22, DateTimeKind.Utc),
-                "2B46BCAFE6D335D2A1860048CF4481B5C6BA9F66"),
+                new DateTime(2027, 4, 21, 17, 15, 54, DateTimeKind.Utc),
+                "204B2DB378F4501748DE248D695DFA4F13B9864B"),
 
             new EndpointPreset(
                 "Office 365 Exchange",
@@ -227,8 +227,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Microsoft Exchange Online Mail Endpoint",
                 new[] { "DigiCert", "Microsoft", "Sectigo", "GlobalSign" },
-                new DateTime(2027, 1, 11, 0, 59, 59, DateTimeKind.Utc),
-                "C7C19E04464D744D810EF31A24C54FC22A7909C5"),
+                new DateTime(2027, 4, 29, 23, 59, 59, DateTimeKind.Utc),
+                "1285C76B907378AB55CBEB80ED5C0206FB707248;1DC177F355493A39AFEBB042BA76C086CEA4D39A"),
 
             new EndpointPreset(
                 "GitHub Services",
@@ -236,8 +236,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "GitHub Repository & Git HTTPS Endpoint",
                 new[] { "Sectigo", "DigiCert", "USERTrust" },
-                new DateTime(2026, 10, 1, 1, 59, 59, DateTimeKind.Utc),
-                "A5471F8766FEAFB2EE469970AEDA6C614D14B21B"),
+                new DateTime(2027, 1, 27, 23, 59, 59, DateTimeKind.Utc),
+                "E652C8BD1CAFD04A44239FA8DAB0C59DEACB79EE"),
 
             new EndpointPreset(
                 "Amazon S3 API",
@@ -245,8 +245,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "AWS S3 Cloud Storage API Endpoint",
                 new[] { "Amazon", "Starfield", "DigiCert", "Sectigo" },
-                new DateTime(2026, 11, 7, 0, 59, 59, DateTimeKind.Utc),
-                "D4870314FE122746E363CC7B43A1D0D8B917AF7D"),
+                new DateTime(2027, 4, 5, 23, 59, 59, DateTimeKind.Utc),
+                "FFD2CC93E6A2F0C1C3B5F5684B6493825411D641"),
 
             new EndpointPreset(
                 "Docker Hub Registry",
@@ -254,8 +254,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Docker Hub Container Image Registry",
                 new[] { "Amazon", "Let's Encrypt", "DigiCert", "Sectigo" },
-                new DateTime(2026, 10, 24, 1, 59, 59, DateTimeKind.Utc),
-                "4857230D1D1933BAD153ECD5F5B811E7F1D348A2"),
+                new DateTime(2027, 3, 10, 23, 59, 59, DateTimeKind.Utc),
+                "536DDA64A259990A60571BDAC3D70201A742F618"),
 
             new EndpointPreset(
                 "Zoom Cloud Meetings",
@@ -263,8 +263,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Zoom Video Conferencing Service",
                 new[] { "DigiCert", "Sectigo", "GTS" },
-                new DateTime(2026, 12, 30, 0, 59, 59, DateTimeKind.Utc),
-                "43413BD950C4C81EB1C4DA67B5EB96BF4AEC7BAF"),
+                new DateTime(2027, 5, 31, 23, 59, 59, DateTimeKind.Utc),
+                "6BC4AE0EFD12108AECEF1DBCC0DA84C53AB43E23"),
 
             new EndpointPreset(
                 "Google Public Web",
@@ -272,8 +272,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Google Public Edge Endpoint",
                 new[] { "GTS", "Google", "DigiCert" },
-                new DateTime(2026, 9, 21, 10, 37, 24, DateTimeKind.Utc),
-                "D9DA8130783E9C6B5F9D18520EBE6D522FFB33E0"),
+                new DateTime(2027, 2, 22, 8, 34, 8, DateTimeKind.Utc),
+                "BB82CF389FFF7F5533831FDBE31D8F4643DCB356"),
 
             new EndpointPreset(
                 "Cloudflare Public Edge",
@@ -281,8 +281,8 @@ public partial class MainViewModel : ObservableObject
                 443,
                 "Cloudflare Public Edge Endpoint",
                 new[] { "Cloudflare", "GTS", "Google", "DigiCert", "Sectigo" },
-                new DateTime(2026, 10, 7, 0, 47, 27, DateTimeKind.Utc),
-                "868B692C5DED0EA40CB860DE746EEA19D0BE2E7C"),
+                new DateTime(2027, 2, 1, 23, 47, 8, DateTimeKind.Utc),
+                "4FB6A9F126F6FD68391614597DA2E883D9729A3B"),
 
             new EndpointPreset(
                 "BadSSL Expired (Test)",
